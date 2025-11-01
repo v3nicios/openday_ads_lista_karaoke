@@ -2,7 +2,3 @@
  pandas
  numpy
 
-python -m venv .venv
-
-. venv/bin/activate
-source .venv/bin/activate
